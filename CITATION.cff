@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "@orizont3d/ingest"
+abstract: "A user's file (bytes) to clean WGS 84 GeoJSON features, in the browser or Node, with no network."
+authors:
+  - family-names: Alexa
+    given-names: Cristina
+    affiliation: "MapTheClouds"
+repository-code: "https://github.com/orizont3d/ingest"
+version: 0.1.0
+license: MIT
+keywords:
+  - GeoJSON
+  - shapefile
+  - KML
+  - CSV
+  - file import

@@ -1,0 +1,74 @@
+{
+  "name": "@orizont3d/ingest",
+  "version": "0.1.0",
+  "description": "A user's file (bytes) to clean WGS 84 GeoJSON features, in the browser or Node, with no network.",
+  "keywords": [
+    "geojson",
+    "csv",
+    "gpx",
+    "kml",
+    "shapefile",
+    "wkt",
+    "proj4",
+    "ingest",
+    "map",
+    "gis",
+    "orizont"
+  ],
+  "homepage": "https://github.com/orizont3d/ingest#readme",
+  "bugs": {
+    "url": "https://github.com/orizont3d/ingest/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orizont3d/ingest.git"
+  },
+  "license": "MIT",
+  "author": "Alexa Cristina (MapTheClouds)",
+  "type": "module",
+  "sideEffects": [
+    "./dist/worker.js"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./maplibre": {
+      "types": "./dist/maplibre/index.d.ts",
+      "default": "./dist/maplibre/index.js"
+    },
+    "./worker": {
+      "types": "./dist/worker.d.ts",
+      "default": "./dist/worker.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "THIRD_PARTY.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "proj4": "^2.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
